@@ -34,6 +34,10 @@ It empowers coaches, players, and parents to manage all football operations — 
 
 Each sprint page includes a 10-minute walkthrough video, screenshots, and performance notes.
 
+Sprint 7: https://youtu.be/72IVP8eTZbA
+Sprint 8: 
+Sprint 9: 
+
 ---
 
 ### 📢 Maintainers
