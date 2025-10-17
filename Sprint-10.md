@@ -32,7 +32,7 @@ Dean Gibson | Developer | Desktop | 16/10/2025 | Stable Internet
 Siyabona Mabona | Tester | Android Phone | 16/10/2025 | Stable Internet
 Ompha | Tester | Android Phone | 16/10/2025 | Stable Internet
 Hado | Tester | Android Phone | 16/10/2025 | Stable Internet
-Thabiso | Tester | Android Phone | 17/10/2025 | Stable Internet
+Thabiso | Teacher | Android Phone | 17/10/2025 | Stable Internet
 Kyle Coimbra | Client | Android Phone | 17/10/2025 | Stable Internet
 Angelina | Tester | Android Phone | 15/10/2025 | Stable Internet
 Fortune Mabona | Developer | Desktop | 17/10/2025 | Stable Internet
@@ -152,7 +152,7 @@ Fortune Mabona | Developer | Desktop | 17/10/2025 | Stable Internet
 <p><strong>UAT Feedback Sheet:</strong> Google Form responses compiled into Excel format.</p>
 </li>
 <li>
-<p><strong>Sprint 10 Video:</strong> 10-minute walkthrough showing updates, design refinements, and bug fixes.</p>
+<p><strong>Sprint 10 Video:</strong> <a href="https://youtu.be/Zo4hwjvIYmw">Watch on YouTube</a></p>
 </li>
 </ul>
 <hr>
@@ -178,131 +178,3 @@ Fortune Mabona | Developer | Desktop | 17/10/2025 | Stable Internet
 <hr>
 <h2>🏆 Summary</h2>
 <p>Sprint 10 successfully concluded the UAT phase, resolving the last feedback points and elevating the user experience to production-level quality. The app is now feature-complete, client-approved, and ready for final handover.</p></body></html><!--EndFragment-->
-</body>
-</html># 🏁 Sprint 10 — User Acceptance Testing (UAT) & Final Refinement
-
-## 🎯 Objective
-
-The goal of **Sprint 10** was to conduct comprehensive **User Acceptance Testing (UAT)** to validate the GoalGetters app's readiness for release. The sprint focused on obtaining real-world feedback from users, identifying and resolving final issues, and refining the user experience across all key modules.
-
-This marked the transition from a Minimum Viable Product (MVP) to a stable, feature-complete version of the app suitable for client delivery and assessment.
-
----
-
-## 🔊 UAT Execution Overview
-
-The testing process involved structured and unstructured feedback from both **testers** and **client representatives**. A Google Form was distributed to participants, covering functional and usability ratings across five main areas:
-
-* Login and Authentication
-* Calendar and Events
-* Navigation
-* Team Management
-* Player Management
-
-### Participants
-
-| Name            | Role      | Device        | Date       | Network         |
-| --------------- | --------- | ------------- | ---------- | --------------- |
-| Dean Gibson     | Developer | Desktop       | 16/10/2025 | Stable Internet |
-| Siyabona Mabona | Tester    | Android Phone | 16/10/2025 | Stable Internet |
-| Ompha           | Tester    | Android Phone | 16/10/2025 | Stable Internet |
-| Hado            | Tester    | Android Phone | 16/10/2025 | Stable Internet |
-| Thabiso         | Teacher   | Android Phone | 17/10/2025 | Stable Internet |
-| Kyle Coimbra    | Client    | Android Phone | 17/10/2025 | Stable Internet |
-| Angelina        | Tester    | Android Phone | 15/10/2025 | Stable Internet |
-| Fortune Mabona  | Developer | Desktop       | 17/10/2025 | Stable Internet |
-
-### General Findings
-
-Average module ratings ranged between **4.6 and 5/5**, showing strong app stability and usability across devices. Most testers highlighted the intuitive interface and seamless navigation. A few minor UX adjustments and bug fixes were suggested, mainly related to layout spacing, consistency, and user prompts.
-
----
-
-## 🔧 Actions Taken Based on Feedback
-
-### 🔄 UI/UX Enhancements
-
-* Redesigned **Calendar screen** to introduce a unified visual hierarchy with lighter and darker theme options.
-* Implemented **FAB-based event creation** flow to align with Android design conventions.
-* Improved **empty state messages** for user clarity (e.g., *“Time to polish your boots”* message for days without events).
-* Adjusted typography, color palette, and spacing to ensure cohesive app styling.
-
-### 🛠️ Structural & Functional Fixes
-
-* Rebuilt **Team Viewer** screen with a **bottom navigation bar** and **floating action button**, improving accessibility and reducing clutter.
-* Added **direct navigation** from team list items to detailed team views.
-* Removed legacy screens for team creation and joining (now replaced with bottom sheets).
-* Fixed inconsistencies in the synchronization logic between RoomDB and Firestore.
-
-### 🔍 Quality Assurance
-
-* Verified all UAT feedback fixes across multiple devices and screen sizes.
-* Confirmed offline-first functionality (RoomDB local persistence) remained stable after UI changes.
-* Conducted a final pass on **Firebase performance metrics** and trace logging.
-
----
-
-## 📊 Merge Summary & GitHub Integration
-
-All feedback-driven improvements were merged via PR **#71: *"Improve front-facing UI according to UAT"***.
-
-### Highlights from PR #71
-
-**New Features:**
-
-* Added team item click listeners to open details.
-* Integrated redesigned calendar view.
-
-**Bug Fixes:**
-
-* Corrected event spacing, colors, and placeholder messaging.
-* Stabilized navigation between activities.
-
-**Style Improvements:**
-
-* Unified color theming and typography.
-* Refined date input placeholders.
-
-**Code Maintenance:**
-
-* Removed redundant layouts and XML bindings.
-* Simplified data adapter interactions and lifecycle observers.
-
----
-
-## 🛡️ Outcomes
-
-By the end of Sprint 10, the GoalGetters application achieved:
-
-* **Full UAT completion** with positive feedback from testers and clients.
-* **Bug-free deployment** verified across devices.
-* **Clean, cohesive design** matching the club brand identity.
-* **Stable synchronization** between offline (RoomDB) and online (Firestore) data layers.
-
-The MVP is now finalized and ready for submission.
-
----
-
-## 💎 Deliverables
-
-* **GitHub Repository:** [[GoalGetters-Application](https://github.com/Deano-Gibson/GoalGetters-Application)](https://github.com/Deano-Gibson/GoalGetters-Application)
-* **UAT Feedback Sheet:** Google Form responses compiled into Excel format.
-* **Sprint 10 Video:** 10-minute walkthrough showing updates, design refinements, and bug fixes.
-
----
-
-## 👤 Final Notes for Submission Video
-
-When recording your Sprint 10 submission:
-
-1. **Start** by showing the Google Form results and summarizing tester feedback.
-2. **Demonstrate** key improvements: calendar redesign, team viewer layout, and smoother navigation.
-3. **Highlight** commit/PR references (e.g., PR #71) to show traceability.
-4. **Explain** how feedback translated into tangible UI and stability enhancements.
-5. **Conclude** with a stable demo showing synchronization, event creation, and role-based views.
-
----
-
-## 🏆 Summary
-
-Sprint 10 successfully concluded the UAT phase, resolving the last feedback points and elevating the user experience to production-level quality. The app is now feature-complete, client-approved, and ready for final handover.
