@@ -12,7 +12,7 @@ Name | Role | Date | Device | Network | Overall Rating | Comments Summary
 Siyabona Mabona | Tester | 16/10/2025 | Android Phone | Stable Internet | ⭐ 5/5 | Excellent experience; noted good performance and UI. Requested minor UX polish.
 Ompha | Tester | 16/10/2025 | Android Phone | Stable Internet | ⭐ 5/5 | No issues found. Praised clean design and strong performance.
 Hado Cloete | Tester | 16/10/2025 | Android Phone | Stable Internet | ⭐ 5/5 | Appreciated design; suggested more customization options.
-Thabiso Matau | Teacher / Tester | 17/10/2025 | Android Phone | Stable Internet | ⭐ 3/5 | Provided detailed critical feedback on navigation, login/auth flow, and usability. Reported multiple UI and validation bugs.
+Thabiso Matau | Tester | 17/10/2025 | Android Phone | Stable Internet | ⭐ 3/5 | Provided detailed critical feedback on navigation, login/auth flow, and usability. Reported multiple UI and validation bugs.
 Kyle Coimbra | Client | 17/10/2025 | Android Phone | Stable Internet | ⭐ 5/5 | Very satisfied with MVP. Suggested small refinements for future versions. Confirmed app readiness.
 Angelina | Tester | 15/10/2025 | Android Phone | Stable Internet | ⭐ 4/5 | Highlighted UI inconsistency in calendar design and team join behavior. Provided detailed visual design feedback.
 Fortune Mabona | Developer | 17/10/2025 | Desktop | Stable Internet | ⭐ 5/5 | Praised performance. Recommended additional features for future versions.
