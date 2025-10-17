@@ -32,7 +32,7 @@ Dean Gibson | Developer | Desktop | 16/10/2025 | Stable Internet
 Siyabona Mabona | Tester | Android Phone | 16/10/2025 | Stable Internet
 Ompha | Tester | Android Phone | 16/10/2025 | Stable Internet
 Hado | Tester | Android Phone | 16/10/2025 | Stable Internet
-Thabiso | Teacher | Android Phone | 17/10/2025 | Stable Internet
+Thabiso | Tester | Android Phone | 17/10/2025 | Stable Internet
 Kyle Coimbra | Client | Android Phone | 17/10/2025 | Stable Internet
 Angelina | Tester | Android Phone | 15/10/2025 | Stable Internet
 Fortune Mabona | Developer | Desktop | 17/10/2025 | Stable Internet
