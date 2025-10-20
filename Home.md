@@ -2,59 +2,70 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>🏠 GoalGetters FC — Project Wiki</h1>
 <p>Welcome to the <strong>GoalGetters FC Application Wiki</strong>.<br>
-This serves as the full documentation for the WIL project — covering all sprints, architecture, and technical implementation.</p>
+This wiki documents the full <strong>WIL 7315 project</strong>, covering all <strong>10 sprints</strong>, the <strong>system architecture</strong>, and <strong>technical implementation</strong>.</p>
 <hr>
 <h2>📘 Quick Navigation</h2>
 
 Section | Description
 -- | --
-Sprint 7 | Initial database setup and offline-first architecture
+Sprint 1 | Project initiation, requirements, and repo setup
+Sprint 2 | Onboarding flow and authentication implementation
+Sprint 3 | Team creation and join-code management
+Sprint 4 | Event scheduling and session planning
+Sprint 5 | Attendance tracking and performance logging
+Sprint 6 | Firestore integration and sync hooks
+Sprint 7 | Database setup and offline-first architecture
 Sprint 8 | UI/UX improvements and feature completion
-Sprint 9 | Performance, scalability, and final polish
+Sprint 9 | Optimization, scalability, and testing
 Sprint 10 | User Acceptance Testing (UAT) and final refinements
 
 
 <hr>
-<h2>⚙️ About the Project</h2>
-<p>GoalGetters FC replaces fragmented tools (WhatsApp, spreadsheets, paper) with one <strong>club management hub</strong>.<br>
-It empowers coaches, players, and parents to manage all football operations — <strong>offline-first</strong>, with <strong>Firestore sync</strong>.</p>
-<hr>
-<h2>📂 Repository</h2>
-<p>🔗 <a href="https://github.com/GoalGetters-FC/GoalGetters-Application">View on GitHub →</a></p>
-<hr>
-<h2>🎥 Sprint Demonstrations</h2>
-<p>Each sprint page includes a 10-minute walkthrough video, screenshots, and performance notes.</p>
-<p>Sprint 7: <a href="https://youtu.be/72IVP8eTZbA">https://youtu.be/72IVP8eTZbA</a><br>
-Sprint 8: <em>link pending</em><br>
-Sprint 9: <a href="https://youtu.be/ZdAFBrEQdy0">https://youtu.be/ZdAFBrEQdy0</a><br>
-Sprint 10: <em><a href="https://youtu.be/">https://youtu.be/</a></em> <em>(UAT walkthrough — 10 min overview)</em></p>
-<hr>
 <h3>📢 Maintainers</h3>
-<p>Project by <strong>Team GoalGetters FC</strong> — BCAD WIL 7315<br>
-For detailed code or architecture info, see the <a href="https://github.com/GoalGetters-FC/GoalGetters-Application#readme">README</a></p></body></html><!--EndFragment-->
+<p><strong>Team GoalGetters FC — BCAD WIL 7315</strong><br>
+For detailed code or architecture info, see the <a href="https://github.com/GoalGetters-FC/GoalGetters-Application#readme">README</a>.</p></body></html><!--EndFragment-->
 </body>
 </html># 🏠 GoalGetters FC — Project Wiki
 
 Welcome to the **GoalGetters FC Application Wiki**.
-This serves as the full documentation for the WIL project — covering all sprints, architecture, and technical implementation.
+This wiki documents the full **WIL 7315 project**, covering all **10 sprints**, the **system architecture**, and **technical implementation**.
 
 ---
 
 ## 📘 Quick Navigation
 
-| Section                                                                               | Description                                           |
-| ------------------------------------------------------------------------------------- | ----------------------------------------------------- |
-| [[Sprint 7](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-7)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-7)   | Initial database setup and offline-first architecture |
-| [[Sprint 8](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-8)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-8)   | UI/UX improvements and feature completion             |
-| [[Sprint 9](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-9)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-9)   | Performance, scalability, and final polish            |
-| [[Sprint 10](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-10)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-10) | User Acceptance Testing (UAT) and final refinements   |
+| Section                                                                               | Description                                         |
+| ------------------------------------------------------------------------------------- | --------------------------------------------------- |
+| [[Sprint 1](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-1)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-1)   | Project initiation, requirements, and repo setup    |
+| [[Sprint 2](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-2)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-2)   | Onboarding flow and authentication implementation   |
+| [[Sprint 3](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-3)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-3)   | Team creation and join-code management              |
+| [[Sprint 4](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-4)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-4)   | Event scheduling and session planning               |
+| [[Sprint 5](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-5)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-5)   | Attendance tracking and performance logging         |
+| [[Sprint 6](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-6)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-6)   | Firestore integration and sync hooks                |
+| [[Sprint 7](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-7)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-7)   | Database setup and offline-first architecture       |
+| [[Sprint 8](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-8)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-8)   | UI/UX improvements and feature completion           |
+| [[Sprint 9](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-9)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-9)   | Optimization, scalability, and testing              |
+| [[Sprint 10](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-10)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Sprint-10) | User Acceptance Testing (UAT) and final refinements |
+
+---
+
+## 🧩 Technical Documentation
+
+| Document                                                                                                      | Description                                     |
+| ------------------------------------------------------------------------------------------------------------- | ----------------------------------------------- |
+| [[Core Layer](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Core-Layer)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Core-Layer)                       | Sync system, role-based access, and use cases   |
+| [[Data Layer](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Data-Layer)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Data-Layer)                       | RoomDB, Firestore, repositories, and DI modules |
+| [[UI Layer](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/UI-Layer)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/UI-Layer)                           | Screens, ViewModels, and state management       |
+| [[Architecture Overview](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Architecture-Overview)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Architecture-Overview) | MVVM flow and Firestore–Room sync diagram       |
+| [[System Design](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/System-Design)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/System-Design)                 | High-level design and data flow                 |
+| [[Testing & Validation](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Testing-&-Validation)](https://github.com/GoalGetters-FC/GoalGetters-Application/wiki/Testing-&-Validation)   | Automated tests, UAT logs, and QA notes         |
 
 ---
 
 ## ⚙️ About the Project
 
-GoalGetters FC replaces fragmented tools (WhatsApp, spreadsheets, paper) with one **club management hub**.
-It empowers coaches, players, and parents to manage all football operations — **offline-first**, with **Firestore sync**.
+**GoalGetters FC** replaces fragmented tools (WhatsApp, paper, spreadsheets) with a single **offline-first football club management hub**.
+It empowers **coaches**, **players**, and **parents** to manage sessions, track stats, and communicate seamlessly — all synced through **Firebase Firestore**.
 
 ---
 
@@ -66,16 +77,18 @@ It empowers coaches, players, and parents to manage all football operations — 
 
 ## 🎥 Sprint Demonstrations
 
-Each sprint page includes a 10-minute walkthrough video, screenshots, and performance notes.
+Each sprint includes a 10-minute demo video, screenshots, and performance notes.
 
-Sprint 7: [https://youtu.be/72IVP8eTZbA](https://youtu.be/72IVP8eTZbA)
-Sprint 8: *link pending*
-Sprint 9: [https://youtu.be/ZdAFBrEQdy0](https://youtu.be/ZdAFBrEQdy0)
-Sprint 10: *[https://youtu.be/](https://youtu.be/)* *(UAT walkthrough — 10 min overview)*
+| Sprint    | Demo Link                                                                    |
+| --------- | ---------------------------------------------------------------------------- |
+| Sprint 7  | [https://youtu.be/72IVP8eTZbA](https://youtu.be/72IVP8eTZbA)                 |
+| Sprint 8  | *Link pending*                                                               |
+| Sprint 9  | [https://youtu.be/ZdAFBrEQdy0](https://youtu.be/ZdAFBrEQdy0)                 |
+| Sprint 10 | [https://youtu.be/](https://youtu.be/) *(UAT walkthrough — 10 min overview)* |
 
 ---
 
 ### 📢 Maintainers
 
-Project by **Team GoalGetters FC** — BCAD WIL 7315
-For detailed code or architecture info, see the [[README](https://github.com/GoalGetters-FC/GoalGetters-Application#readme)](https://github.com/GoalGetters-FC/GoalGetters-Application#readme)
+**Team GoalGetters FC — BCAD WIL 7315**
+For detailed code or architecture info, see the [[README](https://github.com/GoalGetters-FC/GoalGetters-Application#readme)](https://github.com/GoalGetters-FC/GoalGetters-Application#readme).
