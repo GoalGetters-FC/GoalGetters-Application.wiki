@@ -1,0 +1,102 @@
+<html>
+  <body>
+    <h1>🧱 Sprint 4 — Repo Setup, CI/CD, First Components</h1>
+    <p><strong>Submission:</strong> 8 Aug 2025</p>
+    <p><strong>Source:</strong> Sprint 4 PDF</p>
+
+    <h2>Repositories and Organisation</h2>
+    <ul>
+      <li><strong>Org:</strong> github.com/GoalGetters-FC</li>
+      <li><strong>Primary app:</strong> GoalGetters-Application (Android)</li>
+      <li><strong>Docs/FAQ site:</strong> GoalGetters-Confluence (static site via client DNS)</li>
+    </ul>
+    <p><strong>Rationale:</strong> Organisation enables single-ownership handover, centralised access control, and clear repo boundaries.</p>
+
+    <h2>GitHub Actions (CI/CD)</h2>
+    <ul>
+      <li><strong>Runs to date:</strong> 264 workflows (~731 VM minutes)</li>
+      <li><strong>Caching:</strong> Gradle cache to reduce build time</li>
+      <li><strong>Secrets:</strong> <code>google-services.json</code> stored Base64 in Secrets and restored at runtime; sensitive files excluded from VCS</li>
+    </ul>
+
+    <h3>Workflows</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Workflow</th><th>Trigger</th><th>Key Steps</th><th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>android-build.yml</code></td>
+          <td>push/PR on <code>main</code>, <code>staging</code>, <code>topic/**</code>, <code>rollback/**</code>, <code>debug/**</code></td>
+          <td>checkout → JDK 17 → cache Gradle → <code>chmod +x gradlew</code> → restore <code>google-services.json</code> → <code>./gradlew assembleDebug</code></td>
+          <td>Verify build integrity</td>
+        </tr>
+        <tr>
+          <td><code>android-tests.yml</code></td>
+          <td>same as above</td>
+          <td>checkout → JDK 17 → cache Gradle → restore <code>google-services.json</code> → <code>./gradlew test</code></td>
+          <td>Run unit tests</td>
+        </tr>
+        <tr>
+          <td><code>vcs-conventional-branches.yml</code></td>
+          <td>push</td>
+          <td>Validate branch name against policy</td>
+          <td>Keep audit-friendly history</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Branch Policy</h3>
+    <ul>
+      <li>Allowed: <code>main</code>, <code>staging</code>, <code>topic/&lt;lower&gt;</code>, <code>rollback/&lt;lower&gt;</code>, <code>debug/&lt;lower&gt;</code></li>
+      <li>Invalid names fail CI</li>
+    </ul>
+
+    <h2>Contributions (Sprint 4)</h2>
+    <ul>
+      <li><strong>Matt:</strong> Org and repos created; Android scaffold; CI/CD designed; secrets-based build fixes; Firebase Analytics + Crashlytics enabled; offline DB support</li>
+      <li><strong>Dean:</strong> Unified DTO models; DAO → Repository → ViewModel pipeline for team/user/broadcasts; Hilt DI; client DNS for docs site</li>
+      <li><strong>Fortune:</strong> Static FAQ site and initial help content</li>
+      <li><strong>Musa:</strong> Frontend prototype and skeleton UI for design validation</li>
+    </ul>
+
+    <h2>Challenges → Resolutions</h2>
+    <ul>
+      <li><strong>Scope pacing:</strong> Adopted Linear to set short-term targets</li>
+      <li><strong>Vision alignment:</strong> Frequent feedback loops; adjusted field management</li>
+      <li><strong>CI failures from local secrets:</strong> Base64 secrets + restore step in workflows</li>
+    </ul>
+
+    <h2>Sprint Retrospective</h2>
+    <h3>Went well</h3>
+    <ul>
+      <li>CI/CD functional within 48 hours</li>
+      <li>Clear roles enabled parallel work</li>
+      <li>CI surfaced blockers early</li>
+      <li>RoomDB ↔ Firestore sync feasibility validated</li>
+      <li>Initial UI navigation path confirmed</li>
+    </ul>
+    <h3>Improve next</h3>
+    <ul>
+      <li>Add unit tests to increase CI signal</li>
+      <li>Encourage steadier commit cadence</li>
+      <li>Tighter FE/BE coordination</li>
+    </ul>
+
+    <h2>Feature Previews</h2>
+    <ul>
+      <li>Docs site pages available</li>
+      <li>App scaffolding and initial screens compiled</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li>Organisation and repository URLs</li>
+      <li>Actions runs history and workflow YAMLs</li>
+      <li>Screenshots of successful and failed CI runs</li>
+      <li>Compiled APK artifacts from build workflow</li>
+    </ul>
+  </body>
+</html>
