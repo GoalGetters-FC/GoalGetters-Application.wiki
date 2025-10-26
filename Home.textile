@@ -1,0 +1,59 @@
+<html>
+  <body>
+    <h1>🏠 GoalGetters FC — Project Wiki</h1>
+    <p>This wiki indexes all sprint pages and core docs for WIL 7315.</p>
+    <hr>
+
+    <h2>📘 Quick Navigation</h2>
+    <table>
+      <thead>
+        <tr><th>Section</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="./Sprint-1">Sprint 1</a></td><td>Team formation and initial planning</td></tr>
+        <tr><td><a href="./Sprint-2">Sprint 2</a></td><td>Client discovery and requirements</td></tr>
+        <tr><td><a href="./Sprint-3">Sprint 3</a></td><td>Domain analysis and architecture</td></tr>
+        <tr><td><a href="./Sprint-4">Sprint 4</a></td><td>Repo setup and CI/CD</td></tr>
+        <tr><td><a href="./Sprint-5">Sprint 5</a></td><td>Core feature implementation</td></tr>
+        <tr><td><a href="./Sprint-6">Sprint 6</a></td><td>Integration, testing, and hardening</td></tr>
+        <tr><td><a href="./Sprint-7">Sprint 7</a></td><td>Secondary functionality</td></tr>
+        <tr><td><a href="./Sprint-8">Sprint 8</a></td><td>Security and DevOps</td></tr>
+        <tr><td><a href="./Sprint-9">Sprint 9</a></td><td>Performance and scalability</td></tr>
+        <tr><td><a href="./Sprint-10">Sprint 10</a></td><td>UAT and final refinements</td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+    <h2>🧩 Technical Documentation</h2>
+    <table>
+      <thead>
+        <tr><th>Document</th><th>Description</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="./Core-Layer">Core Layer</a></td><td>Sync, RBAC, domain services</td></tr>
+        <tr><td><a href="./Data-Layer">Data Layer</a></td><td>RoomDB, Firestore, repositories, DI</td></tr>
+        <tr><td><a href="./UAT-Document">UAT Document</a></td><td>Test plans, findings, and fixes</td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+    <h2>📂 Repository</h2>
+    <p><a href="https://github.com/GoalGetters-FC/GoalGetters-Application">GitHub – GoalGetters-Application</a></p>
+
+    <hr>
+    <h2>🎥 Sprint Demonstrations</h2>
+    <table>
+      <thead>
+        <tr><th>Sprint</th><th>Demo Link</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Sprint 7</td><td><a href="https://youtu.be/72IVP8eTZbA">https://youtu.be/72IVP8eTZbA</a></td></tr>
+        <tr><td>Sprint 9</td><td><a href="https://youtu.be/ZdAFBrEQdy0">https://youtu.be/ZdAFBrEQdy0</a></td></tr>
+      </tbody>
+    </table>
+
+    <hr>
+    <h3>📢 Maintainers</h3>
+    <p>Team GoalGetters FC — BCAD WIL 7315</p>
+  </body>
+</html>
