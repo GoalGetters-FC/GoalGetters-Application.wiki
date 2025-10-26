@@ -1,0 +1,131 @@
+<html>
+  <body>
+    <h1>🔧 Sprint 5 — Core Feature Implementation</h1>
+    <p><strong>Submission window:</strong> July–Aug 2025</p>
+    <p><strong>Sources:</strong> Sprint 5 Document, Unit Tests, Regression Tests</p>
+
+    <h2>Outcomes</h2>
+    <ul>
+      <li>Core verticals functional end-to-end.</li>
+      <li>Offline-first model demonstrated with Room ⇄ Firestore sync.</li>
+      <li>Unit and regression test suites operational.</li>
+      <li>Navigation paths work without critical blockers.</li>
+    </ul>
+
+    <h2>Core Features Developed</h2>
+
+    <h3>Authentication &amp; User Management — Complete</h3>
+    <ul>
+      <li>Firebase Auth (email/password, Google Sign-In)</li>
+      <li>Role-based access: Coach, Player, Parent, Supporter, Admin</li>
+      <li>Session management and global auth listener</li>
+      <li>User profiles linked to team membership</li>
+    </ul>
+
+    <h3>Team Management — Complete</h3>
+    <ul>
+      <li>Team creation with join codes</li>
+      <li>Member management and role assignment</li>
+      <li>Team switching</li>
+      <li>Firestore integration for team data</li>
+    </ul>
+
+    <h3>Events &amp; Scheduling — Complete (v1)</h3>
+    <ul>
+      <li>Calendar view with categories and styling</li>
+      <li>Create, edit, cancel events (training, match)</li>
+      <li>Venue/location capture</li>
+    </ul>
+
+    <h3>Attendance Tracking — Complete (v1)</h3>
+    <ul>
+      <li>Tick-box UI (present/late/absent)</li>
+      <li>Per-player history view</li>
+      <li>Offline capture; sync on reconnect</li>
+    </ul>
+
+    <h3>Match &amp; Lineup Management — Complete (v1)</h3>
+    <ul>
+      <li>Drag-and-drop formation board</li>
+      <li>Starters and bench</li>
+      <li>Match event logging: goals, cards; storage wired</li>
+      <li>Analytics/season roll-ups scheduled for next sprint</li>
+    </ul>
+
+    <h3>Communication &amp; Broadcasting — Partial (foundations)</h3>
+    <ul>
+      <li>Broadcast and BroadcastStatus models</li>
+      <li>Notifications UI shell</li>
+      <li>Push delivery and parent comms planned for next sprint</li>
+    </ul>
+
+    <h3>Data Synchronization — Complete (core flows)</h3>
+    <ul>
+      <li>Offline-first repositories with <code>is_dirty</code> flags</li>
+      <li>WorkManager for periodic and on-demand sync</li>
+      <li>Firestore sync for events, attendance, lineups, user edits</li>
+      <li>Baseline conflict handling in place</li>
+    </ul>
+
+    <h2>Key Implementation Tasks</h2>
+    <ul>
+      <li><strong>Training Session Planning:</strong> Create/save sessions; calendar integration. ✅</li>
+      <li><strong>Attendance System:</strong> Tick-box, realtime capture, history per player. ✅ (v1)</li>
+      <li><strong>Team Lineups:</strong> Drag-drop formation; visual field; share. ✅</li>
+      <li><strong>Performance Stats:</strong> Goals/cards capture wired; analytics next sprint. ⏳</li>
+      <li><strong>Integration:</strong> Auth ↔ user/team; events ↔ attendance ↔ profiles; lineup ↔ match control. ✅</li>
+    </ul>
+
+    <h2>Technical Architecture (validated)</h2>
+    <ul>
+      <li><strong>DB:</strong> Room (local) + Firestore (remote)</li>
+      <li><strong>Repositories:</strong> Team-scoped hydration; combined offline/online</li>
+      <li><strong>Background:</strong> WorkManager jobs; retries/backoff; idempotent upserts</li>
+      <li><strong>UI/UX:</strong> Material patterns; bottom navigation</li>
+      <li><strong>Security:</strong> Firebase Auth + role-based rules</li>
+    </ul>
+
+    <h2>Testing — Unit</h2>
+    <ul>
+      <li><strong>Tooling:</strong> JUnit 5, MockK, Kotlin Coroutines Test, Robolectric (SDK 33)</li>
+      <li><strong>Suites:</strong>
+        <ul>
+          <li><em>DevClassTest:</em> construction safety under mocked deps</li>
+          <li><em>SomeViewModelTest:</em> LiveData emission on <code>loadUser</code>, coroutine control via <code>advanceUntilIdle</code></li>
+          <li><em>UserRepositoryTest:</em> verifies repository interactions (mocked); recommends fake/in-memory DAO for behavior tests</li>
+        </ul>
+      </li>
+      <li><strong>Gaps noted:</strong> error branches, real DAO integration, boundary and concurrency tests</li>
+    </ul>
+
+    <h2>Testing — Regression/Instrumentation</h2>
+    <ul>
+      <li><strong>RegressionTests:</strong> package integrity, context/resources, intent handling, quick UI checks with short timeouts; stability/performance thresholds</li>
+      <li><strong>Firestore-Free Smoke:</strong> package existence, instrumentation, intent performance (&lt;1s)</li>
+      <li><strong>Design choices:</strong> avoid external deps, graceful degradation, quantitative ✅/❌/⚠️ signals</li>
+    </ul>
+
+    <h2>Implementation Status Summary</h2>
+    <table>
+      <thead>
+        <tr><th>Core Feature</th><th>Status</th><th>Notes</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Authentication &amp; User Mgmt</td><td>Complete</td><td>Production-ready baseline</td></tr>
+        <tr><td>Team Management</td><td>Complete</td><td>Firestore integrated</td></tr>
+        <tr><td>Event Management</td><td>Complete (v1)</td><td>Edit/cancel supported</td></tr>
+        <tr><td>Attendance</td><td>Complete (v1)</td><td>Sync + history available</td></tr>
+        <tr><td>Match &amp; Lineup</td><td>Complete (v1)</td><td>Analytics next sprint</td></tr>
+        <tr><td>Communication/Broadcast</td><td>Partial</td><td>Push + parent comms next</td></tr>
+        <tr><td>Data Sync</td><td>Complete (core)</td><td>Conflict strategy evolving</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li>Feature screenshots: sign-in, sign-up, forgot-password, player-profile, form-a-team, switch-team, team-info, account-info, events-calendar, event-detail, all-events, game-event, attendance, lineup, lineup-field, track-match-event, notifications, add-new-player</li>
+      <li>Unit test docs and regression test docs</li>
+      <li>CI test runs and coverage snapshots</li>
+    </ul>
+  </body>
+</html>
