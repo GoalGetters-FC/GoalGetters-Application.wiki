@@ -71,6 +71,42 @@ Used across UI and logic layers to conditionally enable editing or management fe
 
 ---
 
+## User Authentication via Firebase (Credential)
+
+SignUp
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-153412" src="https://github.com/user-attachments/assets/ddb5fabb-84c0-4555-9dbd-165c6cf18267" />
+
+SignIn
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-153653" src="https://github.com/user-attachments/assets/6570d93c-26da-4323-a7bd-eee157083cc8" />
+
+Password Reset
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-153941" src="https://github.com/user-attachments/assets/183ff530-8970-4e8d-88f3-713705c54f97" />
+
+Account Deletion
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-154108" src="https://github.com/user-attachments/assets/6d7307b0-d721-4806-9055-f33539d9a7eb" />
+
+Logout
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-154231" src="https://github.com/user-attachments/assets/591afb8e-daec-4b02-b13a-45a3f453318c" />
+
+---
+
+## User Authentication via Firebase (Google SSO)
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-154432" src="https://github.com/user-attachments/assets/8ebbb212-8236-4bf1-94da-a82edf5ab585" />
+
+---
+
+## Global authentication monitoring
+
+This provides the instant logout and cache security logic.
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-154810" src="https://github.com/user-attachments/assets/bdc1513b-68b7-4e27-b155-53d1dc3f9f73" />
+
 ## Firebase Crashlytics and Android Logcat synchronisation
 
 Clogger serves as a unified, fault-tolerant logging utility responsible for synchronizing diagnostic data between the local Android Logcat and Firebase Crashlytics services. Its design ensures application logs are consistently captured across environments, even when remote telemetry initialization fails.
