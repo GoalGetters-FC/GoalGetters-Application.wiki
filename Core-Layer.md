@@ -47,7 +47,7 @@ This approach ensures both security, by enforcing access control at the UI layer
 | File | Description |
 |-------|--------------|
 | `AuthorizedAccessUtil` | Defines permission checks for UI and data-level restrictions. Coaches can **edit**, all others are **view-only**. |
-| `AuthorizationService` | Context-aware service that compistely pulls data from the user repository and authentication service to pull the role of the currently authenticated user linked to the currently active user in the current team. |
+| `AuthorizationService` | Context-aware service that compositely pulls data from the user repository and authentication service to query the role of the currently authenticated user linked to the currently active user in the current team. |
 
 **Example:**
 
