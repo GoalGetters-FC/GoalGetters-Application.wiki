@@ -29,7 +29,20 @@ The **core** package provides app-wide utilities and background logic that power
 
 ---
 
-## 👥 Role-Based Access (RBA)
+## 👥 Role-Based Access Control (RBA)
+
+Because the application follows a coach-first design, certain features and actions are restricted to users with coach-level privileges. Non-coach users (e.g., players or general members) have read-only access throughout the application, except for the ability to update their own personal profiles.
+
+This behavior is implemented through data binding and an authorization-aware adapter that works with the `AuthorizationService`. The adapter continuously observes changes in the underlying user data collection and the currently authenticated user through an intermediary view model. When a change occurs, such as switching teams or updating user roles, the adapter evaluates whether the authenticated user has coach-level privileges within the active team context. Based on this evaluation, UI elements that trigger create, update, or delete (CRUD) actions are automatically shown or hidden.
+
+In other words, the interface dynamically adapts to the user’s role:
+
+- Coaches see full functionality (e.g., add, edit, delete buttons).
+- Non-coaches see only view-only screens, with restricted actions removed from the interface.
+
+This approach ensures both security, by enforcing access control at the UI layer, and usability, by preventing users from seeing actions they cannot perform.
+
+<img width="1289" height="720" alt="image" src="https://github.com/user-attachments/assets/c34e4399-e328-4e27-b4a3-12a4b942bcaf" />
 
 | File | Description |
 |-------|--------------|
