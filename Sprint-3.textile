@@ -1,0 +1,130 @@
+<html>
+  <body>
+    <h1>🧩 Sprint 3 — Domain Analysis & Architecture</h1>
+    <p><strong>Submission window:</strong> June 2025</p>
+    <p><strong>Sources:</strong> DDD Document, Client Presentation, Functional Requirements</p>
+
+    <h2>Outcomes</h2>
+    <ul>
+      <li>Domain model completed using DDD terms aligned with client language.</li>
+      <li>Architecture defined: MVVM → Repository → RoomDB/Firestore with offline-first sync.</li>
+      <li>Functional requirements prioritised for MVP vs later phases.</li>
+    </ul>
+
+    <h2>DDD Scope</h2>
+    <h3>Ubiquitous Language</h3>
+    <p>Coach, Player, Parent/Guardian, Squad/Team, TrainingSession, Match, Lineup, Attendance, Notification.</p>
+
+    <h3>Aggregates</h3>
+    <ul>
+      <li><strong>Team</strong> (root for Players, Sessions, Matches)</li>
+      <li><strong>User</strong> (root for auth/roles)</li>
+      <li><strong>Event</strong> (Session/Match)</li>
+      <li><strong>Lineup</strong></li>
+      <li><strong>Attendance</strong></li>
+    </ul>
+
+    <h3>Invariants</h3>
+    <ul>
+      <li>Player belongs to one active Team.</li>
+      <li>Lineup slots are unique per position.</li>
+      <li>Attendance state ∈ {present, late, excused, absent}.</li>
+      <li>Minors require guardian consent.</li>
+    </ul>
+
+    <h2>Core Entities</h2>
+    <ul>
+      <li><strong>User:</strong> auth identity, role membership.</li>
+      <li><strong>Role:</strong> admin, coach, player, parent, supporter.</li>
+      <li><strong>Team:</strong> name, season, branding.</li>
+      <li><strong>Player:</strong> bio, guardian link, jersey, position.</li>
+      <li><strong>Event (TrainingSession/Match):</strong> datetime, venue, notes.</li>
+      <li><strong>Lineup:</strong> formation, starters, bench.</li>
+      <li><strong>Attendance:</strong> per-event status per player.</li>
+      <li><strong>Stat:</strong> goals, cards, minutes, substitutions.</li>
+      <li><strong>Notification:</strong> role-targeted alerts.</li>
+    </ul>
+
+    <h2>Relationships</h2>
+    <ul>
+      <li>User 1-to-many Teams via roles; Admin oversees many Teams.</li>
+      <li>Team 1-to-many Players, Events, Lineups.</li>
+      <li>Player 1-to-many Attendance and Stats.</li>
+      <li>Match 1-to-many PlayerStats; Session 1-to-many Attendance.</li>
+      <li>Parent ↔ Player link for consent and restricted viewing.</li>
+    </ul>
+
+    <h2>Data Model Mappings</h2>
+    <h3>Firestore (remote, NoSQL)</h3>
+    <pre>
+teams/{teamId}
+  players/{playerId}
+  events/{eventId}    // type: session|match
+  lineups/{lineupId}
+  attendance/{attendanceId}
+  stats/{statId}
+    </pre>
+    <p><strong>Common fields:</strong> createdAt, updatedAt, createdBy, dirty.</p>
+
+    <h3>RoomDB (local, SQLite)</h3>
+    <ul>
+      <li>Tables mirror aggregates with FKs to team_id and event_id.</li>
+      <li>Sync fields: remote_id, updated_at, is_dirty, deleted (tombstone).</li>
+      <li>Conflict strategy: compare updated_at; merge non-critical; guarded merges for attendance and results.</li>
+    </ul>
+
+    <h2>Architecture Overview</h2>
+    <ul>
+      <li><strong>UI:</strong> Compose/XML screens (Calendar, Event Detail, Attendance, Lineup).</li>
+      <li><strong>ViewModel:</strong> state, intents, validation, coroutine scopes.</li>
+      <li><strong>Repository:</strong> abstracts Room + Firestore, exposes Flows.</li>
+      <li><strong>Sync:</strong> WorkManager jobs for push/pull; addSnapshotListener for realtime.</li>
+      <li><strong>Auth/Security:</strong> Firebase Auth; Firestore Rules enforce role + team scope; consent gating for minors.</li>
+      <li><strong>Notifications:</strong> FCM topics per team/role for results and schedule updates.</li>
+    </ul>
+
+    <h2>Functional Requirements Snapshot</h2>
+    <ul>
+      <li>FR-01 Training Session Management</li>
+      <li>FR-02 Attendance Tracking</li>
+      <li>FR-03 Team Selection / Formation Tool</li>
+      <li>FR-04 Match Stats &amp; Recordkeeping</li>
+      <li>FR-05 Notifications &amp; Alerts</li>
+      <li>FR-06 Role-Based Access Control</li>
+      <li>FR-07 Player Profiles &amp; Performance Stats</li>
+      <li>FR-08 Calendar View</li>
+      <li>FR-09 Offline Data Support &amp; Sync</li>
+      <li>FR-10 Authentication &amp; SSO</li>
+      <li>FR-11 Coach-level content access</li>
+      <li>FR-12 Public team pages</li>
+      <li>FR-13 Administrative management</li>
+    </ul>
+    <p><strong>MVP (Phase 1):</strong> FR-01–06, FR-08–10.</p>
+    <p><strong>Phase 2+:</strong> FR-07, FR-11–12, FR-13, calendar sync, payments.</p>
+
+    <h2>Non-Functional Alignment</h2>
+    <ul>
+      <li><strong>Offline-first:</strong> Room-first, Firestore sync.</li>
+      <li><strong>Performance:</strong> local reads; indexed queries; background jobs.</li>
+      <li><strong>Reliability:</strong> retries with backoff; idempotent upserts.</li>
+      <li><strong>Security:</strong> rules per role; parent-child scoping; minimal PII.</li>
+      <li><strong>Maintainability:</strong> MVVM, modular packages, DI via Hilt.</li>
+    </ul>
+
+    <h2>Artifacts</h2>
+    <ul>
+      <li>DDD document</li>
+      <li>Client presentation slides</li>
+      <li>Functional Requirements document</li>
+      <li>ERD/class diagram summary and C4 context overview</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li>Approved DDD glossary and aggregate list</li>
+      <li>Architecture notes and sequence sketches</li>
+      <li>Entity relationship summary</li>
+      <li>Backlog items mapped from FRs to MVP</li>
+    </ul>
+  </body>
+</html>
