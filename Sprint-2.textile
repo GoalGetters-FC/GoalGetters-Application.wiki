@@ -1,0 +1,154 @@
+<html>
+  <body>
+    <h1>🧭 Sprint 2 — Client Discovery & Requirements</h1>
+    <p><strong>Submission date:</strong> 17 June 2025</p>
+
+    <h2>Outcomes</h2>
+    <ul>
+      <li>Client discovery completed. Pain points and goals captured.</li>
+      <li>User roles and core journeys defined.</li>
+      <li>Functional and non-functional requirements listed.</li>
+      <li>KPIs and MVP agreed. Brand requirements recorded.</li>
+    </ul>
+
+    <h2>Research Summary</h2>
+    <ul>
+      <li><strong>Client:</strong> Goal Getters FC, community club in Bonaero Park, Gauteng (est. 2023).</li>
+      <li><strong>Problem:</strong> WhatsApp, paper, and spreadsheets cause venue mix-ups, duplicated effort, slow feedback, and weak brand experience.</li>
+      <li><strong>Solution concept:</strong> Single mobile-first hub for planning, line-ups, live stat logging, and parent comms; offline-first; branded.</li>
+    </ul>
+
+    <h2>Pain Points</h2>
+    <ol>
+      <li>Fragmented tools create confusion and duplication.</li>
+      <li>Delayed feedback limits player development.</li>
+      <li>Informal guardian comms cause late arrivals and match-day confusion.</li>
+      <li>Multiple point solutions increase subscription costs.</li>
+      <li>Weak, inconsistent club identity across tools.</li>
+    </ol>
+
+    <h2>Competitor Analysis (excerpt)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Product</th><th>Audience</th><th>Key Features</th><th>Strengths</th><th>Gaps / Our Edge</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>CoachBlitz</td><td>Amateur &amp; semi-pro clubs</td><td>Formation board, training scheduler, parent chat</td><td>Modern UI, comms</td><td>Shallow player-dev stats; cost at scale</td>
+        </tr>
+        <tr>
+          <td>TeamSnap</td><td>Youth teams</td><td>Calendar, roster, messaging, payments</td><td>Easy onboarding, large base</td><td>Generic identity; limited real-time analytics</td>
+        </tr>
+        <tr>
+          <td>Hudl</td><td>Elite/pro clubs</td><td>Video analysis, CVs</td><td>Powerful toolkit</td><td>Overkill and costly for grassroots</td>
+        </tr>
+        <tr>
+          <td>Heja</td><td>Schools &amp; grassroots</td><td>Messaging, RSVPs, parent tasks</td><td>Guardian engagement</td><td>Lacks tactics and stats</td>
+        </tr>
+        <tr>
+          <td>SportEasy</td><td>EU grassroots</td><td>Match sheets, stats, payments</td><td>Multilingual, built-in payments</td><td>Dated UI; limited pathways</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Client Objectives → KPIs</h2>
+    <ul>
+      <li><strong>Centralise club life:</strong> 75% of weekly tasks handled in-app within 3 months.</li>
+      <li><strong>Player growth:</strong> 90% of players engage weekly.</li>
+      <li><strong>Family focus:</strong> ≥95% RSVP rate; ≤2 late payments per squad per term.</li>
+      <li><strong>Club pride:</strong> Branded screens shared ≥2 times per season.</li>
+      <li><strong>Affordability:</strong> Cost per player ≤ ZAR 50/month.</li>
+    </ul>
+
+    <h2>Brand Requirements</h2>
+    <ul>
+      <li>Push notifications signal reliability.</li>
+      <li>Drag-and-drop formation signals professionalism.</li>
+      <li>Offline capabilities ensure inclusivity and flexibility.</li>
+      <li>Branded UI supports identity and sponsor visibility.</li>
+      <li>Role authorisation protects safety and relevance.</li>
+    </ul>
+
+    <h2>Interview Highlights</h2>
+    <ul>
+      <li><strong>Form factors:</strong> Phone first; web optional.</li>
+      <li><strong>MVP must-haves:</strong> Player profiles, drag-drop team builder, attendance ticks, instant alerts.</li>
+      <li><strong>Auth:</strong> Email/password plus Google/Apple.</li>
+      <li><strong>Scale:</strong> &lt;100 concurrent users; must feel fast on weekends.</li>
+      <li><strong>Offline + alerts:</strong> Offline read/write for coaches; realtime alerts when online.</li>
+      <li><strong>Admin:</strong> Club admin grants coach access.</li>
+      <li><strong>Compliance:</strong> Parental consent; role-appropriate data exposure.</li>
+      <li><strong>Timeline:</strong> Quality over deadlines.</li>
+      <li><strong>Post-launch:</strong> Same team maintains and iterates.</li>
+    </ul>
+
+    <h2>User Stories (condensed)</h2>
+    <ul>
+      <li><strong>Coach:</strong> Plan sessions; drag-drop line-ups; log goals/cards; push alerts; manage coach access.</li>
+      <li><strong>Player:</strong> View schedule; track personal stats and attendance.</li>
+      <li><strong>Parent/Guardian:</strong> Receive realtime changes; view only child-related info; consent flows.</li>
+      <li><strong>Supporter/Volunteer:</strong> View public results and fixtures only.</li>
+      <li><strong>Admin:</strong> Create/edit teams; grant coach roles.</li>
+    </ul>
+
+    <h2>Functional Requirements</h2>
+    <ul>
+      <li>Sessions &amp; matches: create, edit, cancel; calendar view.</li>
+      <li>Attendance: per-player tick; bulk update; late flag.</li>
+      <li>Line-ups: drag-drop board; bench; positions.</li>
+      <li>Stats: goals, cards, substitutions; season rollups.</li>
+      <li>Notifications: role-targeted FCM for changes and results.</li>
+      <li>Role-based access for coach, player, parent, supporter, admin.</li>
+      <li>Auth: email/password plus Google/Apple SSO.</li>
+      <li>Offline access with background sync on reconnect.</li>
+      <li>Data protection and parental consent for minors.</li>
+    </ul>
+
+    <h2>Non-Functional Requirements</h2>
+    <ul>
+      <li><strong>Reliability:</strong> 99% uptime target; resilient offline mode; consistent alert delivery.</li>
+      <li><strong>Performance:</strong> Responsive at ~100 concurrent users; background syncing.</li>
+      <li><strong>Supportability:</strong> Modern stack; clean codebase; maintainable by the team.</li>
+      <li><strong>Legal:</strong> POPIA/GDPR compliance; secure storage.</li>
+    </ul>
+
+    <h2>Minimum Viable Product</h2>
+    <ul>
+      <li>Player profiles with photos and season stats.</li>
+      <li>Formation builder (drag-drop).</li>
+      <li>Attendance tracking.</li>
+      <li>Instant alerts.</li>
+      <li>Role-based access.</li>
+      <li>Offline capabilities.</li>
+      <li>Simple auth with Google/Apple options.</li>
+    </ul>
+
+    <h2>Additional Considerations</h2>
+    <ul>
+      <li><strong>Design:</strong> Clean, branded, non-technical friendly.</li>
+      <li><strong>Budget:</strong> Avoid high per-user licensing.</li>
+      <li><strong>Integrations:</strong> None for MVP; consider calendar sync and payments later.</li>
+      <li><strong>Success after 6 months:</strong> Coaches drop spreadsheets; parents trust schedule; players engage; fewer comms issues; low maintenance.</li>
+    </ul>
+
+    <h2>Artifacts</h2>
+    <ul>
+      <li>Client Interviews &amp; Research PDF</li>
+      <li>Interview notes and summaries</li>
+      <li>Competitor matrix</li>
+      <li>User-story set</li>
+      <li>FR/NFR list</li>
+      <li>MVP statement</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li>Client Interviews &amp; Research PDF</li>
+      <li>Meeting notes with stakeholders</li>
+      <li>Competitor matrix table</li>
+      <li>Backlog items created from FR/NFR</li>
+    </ul>
+  </body>
+</html>
