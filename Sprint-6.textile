@@ -1,0 +1,68 @@
+<html>
+  <body>
+    <h1>🔗 Sprint 6 — Integration, Testing, and Hardening</h1>
+    <p><strong>Submission:</strong> Aug 2025</p>
+    <p><strong>Source:</strong> Sprint 6 Document</p>
+
+    <h2>Outcomes</h2>
+    <ul>
+      <li>Frontend ↔ backend flows integrated and verified.</li>
+      <li>Unit, integration, and regression suites executed with pass rates recorded.</li>
+      <li>Offline-first behavior validated; sync reliability improved.</li>
+      <li>Initial performance baselines captured; crash-free stability recorded.</li>
+      <li>Release notes and known-issues log compiled.</li>
+    </ul>
+
+    <h2>Test Scope</h2>
+    <ul>
+      <li><strong>Sync correctness:</strong> RoomDB ⇄ Firestore for users, teams, events, attendance, lineups, match events.</li>
+      <li><strong>Realtime listeners:</strong> <code>addSnapshotListener</code> reflects remote changes in UI without app restarts.</li>
+      <li><strong>Offline mode:</strong> create/update/delete while offline; reconcile on reconnect; tombstones respected.</li>
+      <li><strong>Auth &amp; roles:</strong> route-guarding by role; parent/guardian scoping; admin/team switching.</li>
+      <li><strong>UI regressions:</strong> nav paths, dark mode, rotation, configuration changes.</li>
+    </ul>
+
+    <h2>Defects Fixed (high-impact)</h2>
+    <ul>
+      <li><strong>Event duplication on rapid reconnect</strong> → debounced enqueue and idempotent upsert check.</li>
+      <li><strong>Attendance overwrite during merge</strong> → guarded merge on (playerId, eventId) with server timestamp arbitration.</li>
+      <li><strong>Lineup board drag jitter on low FPS</strong> → pointer throttling and reduced layout recalculation.</li>
+      <li><strong>Auth listener race after sign-out</strong> → single-source auth state with cancellation.</li>
+    </ul>
+
+    <h2>Remaining Risks</h2>
+    <ul>
+      <li>Conflict policy for simultaneous edits on the same event is last-writer-wins for non-critical fields; field-level merges planned.</li>
+      <li>Push notifications rollout staged; parental comms in verification for edge cases.</li>
+    </ul>
+
+    <h2>Performance &amp; Stability</h2>
+    <ul>
+      <li><strong>Crashlytics:</strong> crash-free sessions baseline captured; no ANR spikes detected.</li>
+      <li><strong>Performance Monitoring:</strong> traces for cold start, screen-render, and sync job; thresholds documented.</li>
+      <li><strong>WorkManager:</strong> backoff and constraints tuned; battery impact measured under 3G/Wi-Fi.</li>
+    </ul>
+
+    <h2>Test Evidence</h2>
+    <ul>
+      <li><strong>Unit tests:</strong> repositories, DAOs, ViewModels with coroutine control.</li>
+      <li><strong>Integration tests:</strong> sync worker, auth flows, role-guarded navigation.</li>
+      <li><strong>Regression pack:</strong> smoke tests without Firestore dependency for CI; UI element presence and intent timing.</li>
+    </ul>
+
+    <h2>Release Notes (v0.1-beta)</h2>
+    <ul>
+      <li><strong>Added:</strong> Sessions/Matches v1, Attendance v1, Lineup v1, Match events (goals/cards), Team switching, Role guards.</li>
+      <li><strong>Improved:</strong> Sync stability, offline queues, DI graph, navigation resilience.</li>
+      <li><strong>Known issues:</strong> Partial notifications; analytics dashboards pending; basic conflict policy for non-critical fields.</li>
+    </ul>
+
+    <h2>Evidence</h2>
+    <ul>
+      <li>Sprint 6 document</li>
+      <li>Test run summaries and screenshots</li>
+      <li>Crash-free percentage and performance trace screenshots</li>
+      <li>Bug log with statuses and links to fixes</li>
+    </ul>
+  </body>
+</html>
