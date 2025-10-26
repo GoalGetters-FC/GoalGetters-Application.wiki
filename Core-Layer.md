@@ -29,7 +29,7 @@ The **core** package provides app-wide utilities and background logic that power
 
 ---
 
-## 👥 Role-Based Access Control (RBA)
+## 👥 Role-Based Access Control (RBAC)
 
 Because the application follows a coach-first design, certain features and actions are restricted to users with coach-level privileges. Non-coach users (e.g., players or general members) have read-only access throughout the application, except for the ability to update their own personal profiles.
 
@@ -46,11 +46,21 @@ This approach ensures both security, by enforcing access control at the UI layer
 
 | File | Description |
 |-------|--------------|
-| `RoleAccess` | Defines permission checks for UI and data-level restrictions. Coaches can **edit**, all others are **view-only**. |
+| `AuthorizedAccessUtil` | Defines permission checks for UI and data-level restrictions. Coaches can **edit**, all others are **view-only**. |
+| `AuthorizationService` | Context-aware service that compistely pulls data from the user repository and authentication service to pull the role of the currently authenticated user linked to the currently active user in the current team. |
 
 **Example:**
-```kotlin
-if (RoleAccess.canEdit(user.role)) {
+
+``` kt
+// AuthorizedAccessUtil (manual)
+if (AuthorizedAccessUtil.canEdit(user.role)) {
+    Button { Text("Edit") }
+} else {
+    Text("View Only")
+}
+
+// AuthorizationService (dynamic)
+if (authorizationService.isCurrentUserElevated()) {
     Button { Text("Edit") }
 } else {
     Text("View Only")
