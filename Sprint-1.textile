@@ -1,0 +1,129 @@
+<html>
+  <body>
+    <h1>✅ Sprint 1 — Team Formation & Initial Planning</h1>
+    <p><strong>Window:</strong> June 2025</p>
+
+    <h2>Standards</h2>
+    <ul>
+      <li><strong>Definition of Ready (DoR)</strong>
+        <ul>
+          <li>Objective is clear and unambiguous</li>
+          <li>Team understands required outcomes</li>
+          <li>Assignee has capacity</li>
+          <li>Tools, access, and dependencies available</li>
+          <li>Supporting docs attached</li>
+          <li>Estimated duration assigned</li>
+        </ul>
+      </li>
+      <li><strong>Definition of Done (DoD)</strong>
+        <ul>
+          <li>Meets all pre-defined requirements</li>
+          <li>Peer review and approval completed</li>
+          <li>Tested and behaves as intended</li>
+          <li>Documented</li>
+          <li>Supervisor/stakeholder approval</li>
+          <li>Submitted to required destinations</li>
+          <li>No unaddressed requirements remain</li>
+        </ul>
+      </li>
+    </ul>
+
+    <h2>Objectives</h2>
+    <ul>
+      <li>Confirm client and problem statement</li>
+      <li>Form team and assign roles</li>
+      <li>Define communication and meeting cadence</li>
+      <li>Agree on project scope for Sprints 1–2</li>
+      <li>Set up repos, boards, and initial documentation</li>
+    </ul>
+
+    <h2>Team Structure</h2>
+    <p>Cross-functional roles with primary (P), secondary (S), and backup (B) assignments.</p>
+    <h3>Teams and Leads</h3>
+    <ul>
+      <li><strong>Executive Directors:</strong> Matt, Dean, Musa, Fortune</li>
+      <li><strong>Teams:</strong> Business Operations, Engineering (Backend), UI/UX</li>
+    </ul>
+
+    <h3>Responsibility Matrix (excerpt)</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Capability</th><th>Matt</th><th>Dean</th><th>Musa</th><th>Fortune</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Executive Directors</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+        <tr><td>Interface &amp; Design</td><td>S</td><td></td><td></td><td>P</td></tr>
+        <tr><td>User Experience</td><td>S</td><td>B</td><td></td><td>P</td></tr>
+        <tr><td>Database Engineer</td><td></td><td>S</td><td>P</td><td></td></tr>
+        <tr><td>Software Engineer</td><td>P</td><td>P</td><td>B</td><td>B</td></tr>
+        <tr><td>Cloud Engineer</td><td></td><td>S</td><td>P</td><td></td></tr>
+        <tr><td>DevOps</td><td></td><td>P</td><td>B</td><td></td></tr>
+        <tr><td>QA Engineer</td><td></td><td></td><td></td><td>S</td></tr>
+        <tr><td>Requirements Analyst</td><td>S</td><td></td><td>P</td><td></td></tr>
+        <tr><td>Documents Specialist</td><td>P</td><td>B</td><td>B</td><td>P</td></tr>
+      </tbody>
+    </table>
+    <p>(P) primary, (S) secondary, (B) backup.</p>
+
+    <h3>Role Expectations</h3>
+    <ul>
+      <li><strong>Executive Directors:</strong> Strategic decisions and alignment</li>
+      <li><strong>Interface &amp; Design / UX:</strong> Brand system, UI flows, navigation</li>
+      <li><strong>Database Engineer:</strong> Schemas, ERDs, indexes, repository pattern</li>
+      <li><strong>Software Engineer:</strong> Backend services, modular code, performance</li>
+      <li><strong>Cloud Engineer:</strong> Provider selection, integrations, cost analysis</li>
+      <li><strong>DevOps:</strong> CI/CD, versioning, deployments</li>
+      <li><strong>QA Engineer:</strong> Test plans, quality gates</li>
+      <li><strong>Requirements Analyst:</strong> Elicitation, validation, scope control</li>
+      <li><strong>Documents Specialist:</strong> Minutes, product docs, presentations</li>
+    </ul>
+
+    <h2>Collaboration</h2>
+    <h3>Meetings cadence</h3>
+    <ul>
+      <li>Monday: Sprint retrospective</li>
+      <li>Wednesday: Team conferences</li>
+      <li>Saturday: Progress updates and triage</li>
+    </ul>
+    <h3>Communication</h3>
+    <ul>
+      <li><strong>WhatsApp:</strong> quick comms, polls, events</li>
+      <li><strong>Discord:</strong> structured channels, roles, GitHub integrations</li>
+    </ul>
+
+    <h2>Project Management Tools</h2>
+    <ul>
+      <li><strong>GitHub Projects:</strong> issues, Kanban/table views, milestones</li>
+      <li><strong>Figma Boards:</strong> whiteboarding, diagrams, comments</li>
+    </ul>
+
+    <h2>Scope (Sprint 1)</h2>
+    <ul>
+      <li>Team charter and responsibility matrix</li>
+      <li>Repo and branch strategy agreed and created</li>
+      <li>Initial backlog drafted and prioritized</li>
+      <li>Meeting schedule and communication protocols finalized</li>
+      <li>Risk register v1 with mitigation owners</li>
+    </ul>
+
+    <h2>Decisions</h2>
+    <ul>
+      <li>Tech stack: Kotlin Android, RoomDB, Firebase Auth, Firestore, FCM</li>
+      <li>Architecture: Offline-first with WorkManager-based sync in later sprints</li>
+      <li>Security: Firebase Auth with role-based access in later sprints</li>
+      <li>Source control: GitHub with protected main, PR reviews required</li>
+    </ul>
+
+    <h2>Artifacts</h2>
+    <ul>
+      <li>Team Guidelines PDF</li>
+      <li>Responsibility matrix and role expectations</li>
+      <li>Meeting schedule and communications charter</li>
+      <li>Sprint 1 scope and initial backlog</li>
+      <li>Risk register v1</li>
+    </ul>
+
+  </body>
+</html>
