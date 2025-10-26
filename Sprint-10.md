@@ -155,26 +155,7 @@ Fortune Mabona | Developer | Desktop | 17/10/2025 | Stable Internet
 <p><strong>Sprint 10 Video:</strong> <a href="https://youtu.be/Zo4hwjvIYmw">Watch on YouTube</a></p>
 </li>
 </ul>
-<hr>
-<h2>👤 Final Notes for Submission Video</h2>
-<p>When recording your Sprint 10 submission:</p>
-<ol>
-<li>
-<p><strong>Start</strong> by showing the Google Form results and summarizing tester feedback.</p>
-</li>
-<li>
-<p><strong>Demonstrate</strong> key improvements: calendar redesign, team viewer layout, and smoother navigation.</p>
-</li>
-<li>
-<p><strong>Highlight</strong> commit/PR references (e.g., PR #71) to show traceability.</p>
-</li>
-<li>
-<p><strong>Explain</strong> how feedback translated into tangible UI and stability enhancements.</p>
-</li>
-<li>
-<p><strong>Conclude</strong> with a stable demo showing synchronization, event creation, and role-based views.</p>
-</li>
-</ol>
+
 <hr>
 <h2>🏆 Summary</h2>
 <p>Sprint 10 successfully concluded the UAT phase, resolving the last feedback points and elevating the user experience to production-level quality. The app is now feature-complete, client-approved, and ready for final handover.</p></body></html><!--EndFragment-->
