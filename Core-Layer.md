@@ -71,6 +71,15 @@ Used across UI and logic layers to conditionally enable editing or management fe
 
 ---
 
+## Firebase Crashlytics and Android Logcat synchronisation
+
+Clogger serves as a unified, fault-tolerant logging utility responsible for synchronizing diagnostic data between the local Android Logcat and Firebase Crashlytics services. Its design ensures application logs are consistently captured across environments, even when remote telemetry initialization fails.
+
+<img width="1280" height="720" alt="mermaid-diagram-2025-10-26-152221" src="https://github.com/user-attachments/assets/c76b67bc-74bb-4abd-9374-a017661b9e57" />
+
+
+---
+
 ## 🧰 DevClass Utility
 
 | File | Description |
