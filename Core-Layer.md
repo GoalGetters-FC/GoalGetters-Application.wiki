@@ -40,7 +40,7 @@ In other words, the interface dynamically adapts to the user’s role:
 - Coaches see full functionality (e.g., add, edit, delete buttons).
 - Non-coaches see only view-only screens, with restricted actions removed from the interface.
 
-This approach ensures both security, by enforcing access control at the UI layer, and usability, by preventing users from seeing actions they cannot perform.
+This approach ensures both security, by enforcing access control at the UI layer, and usability, by preventing users from seeing actions they cannot perform. RbAC follows a zero-trust, guilty until proven innocent approach. Elements are secured by default, and are only permitted access until the user is fully verified.
 
 <img width="1289" height="720" alt="image" src="https://github.com/user-attachments/assets/c34e4399-e328-4e27-b4a3-12a4b942bcaf" />
 
